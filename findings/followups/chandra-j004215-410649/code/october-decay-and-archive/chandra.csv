@@ -1,0 +1,9 @@
+file,sha256,url
+27491.fits.gz,411e3dc2772697d97b7dccca495ea551409d051d8799bcfab55a305ab2ce3388,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/27491/primary/hrcf27491N002_evt2.fits.gz
+27491dtf.fits.gz,e7a2948659d8f056dec19ebea019f27b8fa8a07e31f1076e272159c76c0b918e,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/27491/primary/hrcf27491_001N002_dtf1.fits.gz
+27694.fits.gz,c2abde2fb0f49253a90d16ee88302e246181727a2434610769ca5a9e8579a96d,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/4/27694/primary/hrcf27694N002_evt2.fits.gz
+27694dtf.fits.gz,59dcd734fb66cd07951e9a82fadec0665c7380ab8b8c62080037d13c728c9883,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/4/27694/primary/hrcf27694_001N002_dtf1.fits.gz
+27695.fits.gz,bf096d910d596fba01cc42a0cff6142b9a6271b0776d505a3ad8c2ac225e4567,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/5/27695/primary/hrcf27695N002_evt2.fits.gz
+27695dtf.fits.gz,7003183a0f14e63da45933a9b033c34ac149c119eeffaf443582b0c935dd7a81,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/5/27695/primary/hrcf27695_000N002_dtf1.fits.gz
+orbitf812549105N001_eph1.fits.gz,8f98025823e8bdb9cdd65465f4b7e07e576faa7f4bfca8d26afb76bb9618768a,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/27491/primary/orbitf812549105N001_eph1.fits.gz
+orbitf814363505N001_eph1.fits.gz,a14ab4f22492f73ad389fbfaf84c19460ba1f6071368f94d20914da5e260c1ec,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/5/27695/primary/orbitf814363505N001_eph1.fits.gz
