@@ -1,0 +1,4 @@
+obs,mjd,url,sha256
+23872,60201.1508680556,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/2/23872/primary/hrcf23872N002_evt2.fits.gz,2bf026781d02b8d113145efc4175a3d3d7a9a1bb6dc63bf4338f5e7f83a64d72
+28911,60205.0227314815,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/28911/primary/hrcf28911N002_evt2.fits.gz,02d363a6844275b0ac93a37f38205bb4dbfc15a883ec563298b41e32faf26156
+27694,60219.9139930556,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/4/27694/primary/hrcf27694N002_evt2.fits.gz,c2abde2fb0f49253a90d16ee88302e246181727a2434610769ca5a9e8579a96d
