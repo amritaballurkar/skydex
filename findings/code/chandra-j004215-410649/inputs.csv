@@ -1,0 +1,12 @@
+obs,mjd,url,sha256
+23871,59505.2808333333,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/23871/primary/hrcf23871N002_evt2.fits.gz,2d3754119c6bc43c1ec6671a1cb147dbdd71331163d351f99c94f40d92294122
+26163,59507.9710300926,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/3/26163/primary/hrcf26163N002_evt2.fits.gz,887a3b21de30904bdb911d03173ada0c12c2245780bcb162325550518abfd0d8
+23872,60201.1508680556,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/2/23872/primary/hrcf23872N002_evt2.fits.gz,2bf026781d02b8d113145efc4175a3d3d7a9a1bb6dc63bf4338f5e7f83a64d72
+28911,60205.0227314815,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/28911/primary/hrcf28911N002_evt2.fits.gz,02d363a6844275b0ac93a37f38205bb4dbfc15a883ec563298b41e32faf26156
+27694,60219.9139930556,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/4/27694/primary/hrcf27694N002_evt2.fits.gz,c2abde2fb0f49253a90d16ee88302e246181727a2434610769ca5a9e8579a96d
+27491,60224.4284722222,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/1/27491/primary/hrcf27491N002_evt2.fits.gz,411e3dc2772697d97b7dccca495ea551409d051d8799bcfab55a305ab2ce3388
+27695,60242.0524537037,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/5/27695/primary/hrcf27695N002_evt2.fits.gz,bf096d910d596fba01cc42a0cff6142b9a6271b0776d505a3ad8c2ac225e4567
+27493,60510.2948263889,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/3/27493/primary/hrcf27493N002_evt2.fits.gz,3c8b524546cb08ddf6da41c432fbfdb45a4ec29662931e0356f94f204a82f20e
+29482,60511.983900463,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/2/29482/primary/hrcf29482N002_evt2.fits.gz,341ef294cfbe2866efcc5b7a46ca7a753c6b070519641401afc0a7d5a669793c
+23873,60557.0674421296,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/3/23873/primary/hrcf23873N002_evt2.fits.gz,cfdb30f33ede54bf1934948924dfccdaf775860fb6c607bbab41dc4a7984e644
+29518,60559.6752893518,https://heasarc.gsfc.nasa.gov/FTP/chandra/data/byobsid/8/29518/primary/hrcf29518N002_evt2.fits.gz,4475c055d5d3c53b96a82dbc9709ec4824bf9d8a8fe53746616365c85cacedbb
